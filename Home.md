@@ -10,4 +10,4 @@ This section explains the structure and mechanism used by the original PHM ticta
 ***
 
 ## the plan
-This section explains what and how are we going to improve the original package. 
+This section explains what and how are we going to improve the original package. The plan will be organized as per project issue. 
