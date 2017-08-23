@@ -1,7 +1,7 @@
 # Welcome to the Power House Museum tictacteo Evoluation wiki!
-This section explains the structure and mechanism used by the original PHM tictactoe package. 
 
 ## The structure of the original package
+This section explains the structure and mechanism used by the original PHM tictactoe package. 
 
 ### the class/objects
 
