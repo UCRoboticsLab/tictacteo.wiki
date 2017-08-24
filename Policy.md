@@ -46,6 +46,7 @@ The following gives a brief guide line of this workflow, you may find more in de
 
 ```
    $mkdir -p phm_ws/src
+   $cd phm_ws/src
    $git clone https://UCRoboticsLab/tictacteo phm
 ```
 >    2. Create a new feature branch or checkout a existing feature branch in your local working space. The name of the branch should be associated with a specific issue number. e.g. iss123
