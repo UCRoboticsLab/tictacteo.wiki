@@ -53,6 +53,7 @@ The following gives a brief guide line of this workflow, you may find more in de
 >   To create and check out a checkout a branch
 ```   
    $git checkout -b branch_name
+   $git push -u origin branch_name
 ```
 >   Or to switch to an existing branch 
 ```
