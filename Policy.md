@@ -45,7 +45,7 @@ The following gives a brief guide line of this workflow, you may find more in de
 >    1. Create a directory for your local workspace and clone the repository to your local hard drive
 
 ```
-   $mkdir phm_ws
+   $mkdir -p phm_ws/src
    $git clone https://UCRoboticsLab/tictacteo phm
 ```
 >    2. Create a new feature branch or checkout a existing feature branch in your local working space. The name of the branch should be associated with a specific issue number. e.g. iss123
