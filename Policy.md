@@ -42,8 +42,24 @@ This project stores its source code and documents in GIT repository. Contributor
 
 The following gives a brief guide line of this workflow, you may find more in details at [here](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow)
 ### The typical work-flow
->    1. Clone the repository to your local hard drive
->    2. Create a new feature branch or checkout a existing feature branch in your local working space. 
+>    1. Create a directory for your local workspace and clone the repository to your local hard drive
+
+```
+   $mkdir phm_ws
+   $git clone https://UCRoboticsLab/tictacteo phm
+```
+>    2. Create a new feature branch or checkout a existing feature branch in your local working space. The name of the branch should be associated with a specific issue number. e.g. iss123
+
+>   To create and check out a checkout a branch
+```   
+   $git checkout -b branch_name
+```
+>   Or to switch to an existing branch 
+```
+   $git fetch 
+   $git checkout branch_name
+   $git push -u origin branch_name
+```
 >    3. Update the issue note to indicate the name of the associated branch. 
 >    4. Make your change and push what ever you like to the remote branch. 
 >    5. Test your change on the branch. 
