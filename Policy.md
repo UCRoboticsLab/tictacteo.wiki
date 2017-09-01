@@ -146,7 +146,7 @@ remove anything except .git and .gitignore.
 
 `cd ..` change to parent directory
 
-`doxygen ../doxygen.cfg` Generate new documents according to the dxygen.cfg file in parent directory. 
+`doxygen doxygen.cfg` Generate new documents according to the dxygen.cfg file in parent directory. 
 
 `cd html` changed to html directory
 
