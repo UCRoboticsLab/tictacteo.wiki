@@ -136,7 +136,7 @@ This project adapts Doxygen as the automatic documentation tool. The reason to n
 
 `mkdir -p src/phm/html` create a subdirectory called 'html' 
 
-`cd src/phm` change to the newly created directory
+`cd src/phm/html` change to the newly created directory
 
 `git clone https://github.com/UCRoboticsLab/tictacteo .` Clone the project repo to current directory
 
