@@ -126,3 +126,29 @@ class SomeClass:
 ```
 
 Note: PyDev could auto-fill the docstring comments for you by place the cursor on the object and press Ctrl+1.
+
+## Documentation
+This project adapts Doxygen as the automatic documentation tool. If the comments convention above is followed in the source code, Doxygen would take care of rest and generate html documents for the project. Currently the html files has to be generated locally and push to 'gh-pages' branch in the project repository.  To update the documents, do this in your working space: 
+
+`git fetch` Get the latest updates
+
+`git checkout master` Make sure we working on the master branch
+
+`mkdir -p src/phm/html` create a subdirectory called 'html' 
+
+`cd src/phm` change to the newly created directory
+
+`git clone https://github.com/UCRoboticsLab/tictacteo .` Clone the project repo to current directory
+
+`git checkout gh-pages` Switch to the documents branch in the html directory
+
+remove anything except .git and .gitignore. 
+
+`../doxygen doxygen.cfg` Generate new documents according to the dxygen.cfg file in parent directory. 
+
+`git commit -am "Updated html documents."` commit to 'gh-pages' branch. NOTE: this has to be done in html 
+directory. If you do it in src/phm directory, you commit to 'master' branch. Using `git status` to check the current branch if you are not sure. 
+
+`git push origin gh-pages` Publish the new documents on 'gh-pages' branch. 
+
+Check the result on https://ucroboticslab.github.io/tictacteo/index.html
