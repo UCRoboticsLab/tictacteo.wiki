@@ -128,7 +128,7 @@ class SomeClass:
 Note: PyDev could auto-fill the docstring comments for you by place the cursor on the object and press Ctrl+1.
 
 ## Documentation
-This project adapts Doxygen as the automatic documentation tool. If the comments convention above is followed in the source code, Doxygen would take care of rest and generate html documents for the project. Currently the html files has to be generated locally and push to 'gh-pages' branch in the project repository.  To update the documents, do this in your working space: 
+This project adapts Doxygen as the automatic documentation tool. The reason to not using Sphinx is that this project would be an mix of Python and C++. If the comments convention above is followed in the source code, Doxygen would take care of rest and generate html documents for the project. Currently the html files has to be generated locally and push to 'gh-pages' branch in the project repository.  To update the documents, do this in your working space: 
 
 `git fetch` Get the latest updates
 
@@ -152,3 +152,7 @@ directory. If you do it in src/phm directory, you commit to 'master' branch. Usi
 `git push origin gh-pages` Publish the new documents on 'gh-pages' branch. 
 
 Check the result on https://ucroboticslab.github.io/tictacteo/index.html
+
+TODO: Add Travis CI to the Github repo to implement Continuous Integration. Thus removes the need to re-generate html files locally. Travis CI would be invoked by GitHub to update the htmls whenever a push to 'master' branch.  
+
+TODO: Add Python filters like doxypy or doxypypy to make doxygen smarter to python code. 
