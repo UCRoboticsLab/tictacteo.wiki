@@ -93,4 +93,36 @@ Currently this project doesn't require debugging information to be printed. Howe
 
 The guidelines for 'rosconsole' logging facility can be find [here](http://wiki.ros.org/roscpp/Overview/Logging). 
 
+## Comments
+### Python comments
+Python comments should be made to Module, Module members, Class, and Class members. 
 
+To comment a module, put the comment block at the beginning of .py file. 
+```python
+########################################################
+# @package baxterbase
+#
+# More details about this module
+#
+# @copyright  2015-2017 UCRoboticsLab, All rights reserved.         
+########################################################
+```
+To comment a function in Python docstring style.
+```python
+def foo(self, arg1, arg2):
+    '''!
+    Perform open, close and calibrate with gripper. 
+    @param arg1: describe the parameter
+    @param arg2: describe the parameter
+    @return : describe the returned value (Optional)
+    '''
+```
+To comment a class in Python docstring style. 
+```python
+class SomeClass:
+    '''!
+    @brief Details about this class. 
+    '''
+```
+
+Note: PyDev could auto-fill the docstring comments for you by place the cursor on the object and press Ctrl+1.
