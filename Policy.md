@@ -144,7 +144,7 @@ This project adapts Doxygen as the automatic documentation tool. The reason to n
 
 remove anything except .git and .gitignore. 
 
-`../doxygen doxygen.cfg` Generate new documents according to the dxygen.cfg file in parent directory. 
+`doxygen ../doxygen.cfg` Generate new documents according to the dxygen.cfg file in parent directory. 
 
 `git commit -am "Updated html documents."` commit to 'gh-pages' branch. NOTE: this has to be done in html 
 directory. If you do it in src/phm directory, you commit to 'master' branch. Using `git status` to check the current branch if you are not sure. 
